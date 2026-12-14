@@ -1,0 +1,17 @@
+{
+  "name": "photo-sharing",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "dependencies": {
+    "concurrently": "^10.0.7"
+  },
+  "scripts": {
+    "start": "concurrently \"npm run start -w frontend\" \"npm run start -w backend\""
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
+}
